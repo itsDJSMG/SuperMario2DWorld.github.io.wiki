@@ -1,0 +1,1 @@
+This is Only The Update Log. The Official Web is under construction. The link will be put here sooner or later.
