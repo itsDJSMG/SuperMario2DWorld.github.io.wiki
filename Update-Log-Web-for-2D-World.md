@@ -13,7 +13,7 @@ The Page Where Update Info is...
 
 0.6 Updated HUD
 
-0.7 UPDATE HUD for timer
+0.7 NEW HUD for timer
 
 More coming soon,
 2D World Team
