@@ -15,5 +15,7 @@ The Page Where Update Info is...
 
 0.7 NEW HUD for timer
 
+0.8 COMPLETLEY CHANGED ART
+
 More coming soon,
 2D World Team
