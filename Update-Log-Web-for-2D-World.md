@@ -17,5 +17,7 @@ The Page Where Update Info is...
 
 0.8 COMPLETLEY CHANGED ART
 
+0.9 Working... even the memebers don't know yet, but _meow-gobo_
+
 More coming soon,
 2D World Team
